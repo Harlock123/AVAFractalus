@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <!-- AVAFractalus's icon: the view from a cockpit over jagged fractal mountains at dusk, layered into the haze,
+       with a rescue beacon pulsing on a ridge and the gunsight over it, in our own colours. The source of
+       AppIcon.ico, AppIcon.png and AppIcon.icns: run make-icons.sh after changing it. AppIcon-small.svg is the
+       same picture with fewer, heavier shapes, for 24 px and under. -->
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2a1458"/>
+      <stop offset="0.55" stop-color="#9a3a7a"/>
+      <stop offset="1" stop-color="#ff9a4a"/>
+    </linearGradient>
+    <clipPath id="tile"><rect x="8" y="8" width="240" height="240" rx="52"/></clipPath>
+  </defs>
+  <g clip-path="url(#tile)">
+    <rect x="8" y="8" width="240" height="240" fill="url(#sky)"/>
+    <circle cx="186" cy="62" r="16" fill="#ffe0a8" opacity="0.9"/>
+    <!-- far, middle and near ridges, each more jagged and darker -->
+    <path d="M0 150 L22 132 L36 140 L58 112 L74 128 L92 104 L108 122 L126 98 L146 120 L164 106 L182 126 L204 102 L224 124 L242 110 L256 118 L256 256 L0 256 Z" fill="#b8507a"/>
+    <path d="M0 176 L18 160 L30 168 L50 138 L62 152 L80 130 L98 156 L114 144 L132 164 L150 136 L166 150 L184 128 L200 152 L218 140 L236 160 L256 146 L256 256 L0 256 Z" fill="#6a2a6a"/>
+    <path d="M0 210 L24 186 L40 198 L64 170 L84 194 L104 182 L124 204 L148 176 L170 198 L192 184 L214 206 L238 180 L256 194 L256 256 L0 256 Z" fill="#2e1238"/>
+    <!-- the beacon on the middle ridge -->
+    <circle cx="150" cy="136" r="18" fill="none" stroke="#7aff9a" stroke-width="4" opacity="0.55"/>
+    <circle cx="150" cy="136" r="8" fill="#7aff9a"/>
+    <!-- the gunsight -->
+    <g stroke="#c8ffd8" stroke-width="5" stroke-linecap="round" fill="none">
+      <circle cx="150" cy="136" r="34"/>
+      <path d="M150 90 L150 108 M150 164 L150 182 M104 136 L122 136 M178 136 L196 136"/>
+    </g>
+    <!-- canopy struts -->
+    <path d="M8 8 L60 8 L20 120 L8 128 Z M248 8 L196 8 L236 120 L248 128 Z" fill="#14101e"/>
+    <path d="M0 232 L256 232 L256 256 L0 256 Z" fill="#14101e"/>
+  </g>
+  <rect x="8.5" y="8.5" width="239" height="239" rx="51.5" fill="none" stroke="#3a1a5a" stroke-opacity="0.8" stroke-width="5"/>
+</svg>
